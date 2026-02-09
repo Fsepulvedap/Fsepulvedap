@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Fernando Sepúlveda</h1>
 <h3 align="center">A passionate Full Stack developer from Chile</h3>
 
-- 🔭 I’m currently working on [TherapyLink](https://github.com/Fsepulvedap/proyecto-final--pt53-grupo5-ok)
+- 🔭 I’m currently working on [SwaplyAr/ NoContry](https://github.com/Fsepulvedap/proyecto-final--pt53-grupo5-ok)
 
 - 🌱 I’m currently learning **NestJS, Redis, TypeORM**
 
